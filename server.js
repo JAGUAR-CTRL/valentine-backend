@@ -8,7 +8,7 @@ config();
 const app = express();
 app.use(express.json());
 app.use(cors({
-    origin: ['http://evangel-special.netlify.app', 'http://localhost:5173']
+    origin: ['https://evangel-special.netlify.app']
 }));
 
 mongoose.connect(process.env.MONGODB_URI).then(() => console.log('Connected to database...'))
