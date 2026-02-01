@@ -1,0 +1,7 @@
+###
+POST http://localhost:5049/message
+Content-Type: application/json
+
+{
+    "message": "WHatever fr"
+}
